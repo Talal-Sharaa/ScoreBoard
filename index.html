@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="index.js" defer></script>
+    <title>Score Board</title>
+  </head>
+  <body>
+    <div class="score-board">
+      <div class="team" id="Home">
+        <h2 class="team-name">Home</h2>
+        <div class="score-container">
+          <p class="score">0</p>
+        </div>
+        <div class="button-container">
+          <button class="increment" onclick="incrementScore('Home', 1)">
+            +1
+          </button>
+          <button class="increment" onclick="incrementScore('Home', 2)">
+            +2
+          </button>
+          <button class="increment" onclick="incrementScore('Home', 3)">
+            +3
+          </button>
+        </div>
+      </div>
+      <div class="team" id="Guest">
+        <h2 class="team-name">Guest</h2>
+        <div class="score-container">
+          <p class="score">0</p>
+        </div>
+        <div class="button-container">
+          <button class="increment" onclick="incrementScore('Guest', 1)">
+            +1
+          </button>
+          <button class="increment" onclick="incrementScore('Guest', 2)">
+            +2
+          </button>
+          <button class="increment" onclick="incrementScore('Guest', 3)">
+            +3
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
